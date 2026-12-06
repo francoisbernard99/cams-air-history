@@ -129,3 +129,4 @@
 {"days": 8, "duration_s": 0.78, "outcome": "ok", "range": "2026-11-26..2026-12-03", "rows": 5760, "run_at": "2026-12-03T05:03:45+00:00", "sites": 5, "species": 6}
 {"days": 8, "duration_s": 0.62, "outcome": "ok", "range": "2026-11-27..2026-12-04", "rows": 5760, "run_at": "2026-12-04T05:58:12+00:00", "sites": 5, "species": 6}
 {"days": 8, "duration_s": 0.74, "outcome": "ok", "range": "2026-11-28..2026-12-05", "rows": 5760, "run_at": "2026-12-05T14:23:35+00:00", "sites": 5, "species": 6}
+{"days": 8, "duration_s": 0.86, "outcome": "ok", "range": "2026-11-29..2026-12-06", "rows": 5760, "run_at": "2026-12-06T14:26:11+00:00", "sites": 5, "species": 6}
